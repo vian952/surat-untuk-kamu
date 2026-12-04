@@ -9,46 +9,46 @@ Sebelum masuk ke topik pembicaraan aku mau mengucapkan terimaksih kepada kamu se
 sekarang Kembali ke leptopp
 Jadi aku	 : viandhika putra vauzi 
 Peran 		: sebagai calon kamu
-Ingin mengajak tuanputriku untuk berjulun julun pada hari minggu yang bertepatan pada tanggal 6 desember yang dimana ialah hari kamu lahir di dunia, hari dimana kamu hidup di dunia, makaa akuu viandhika putra vauzi selaku calon kmau ingin membuat hari dimana kamu lahir ituu terasa sangat Bahagia dan menyenangkan, dan aku pun mendakan kamu semoga di panjangkan umurnya di lancarkan rezekinya dan di permudah segala urusanya oleh allah, jadii sekian dari aku kurang lebih nya mohon maaf, wasalamualaikum warohmatullahi wabarokatu.`;
+Ingin mengajak tuanputriku untuk berjulun julun pada hari minggu yang bertepatan pada tanggal 6 desember yang dimana ialah hari kamu lahir di dunia, hari dimana kamu hidup di dunia, makaa akuu viandhika putra vauzi selaku calon kamu ingin membuat hari dimana kamu lahir ituu terasa sangat Bahagia dan menyenangkan, dan aku pun mendoakan kamu semoga di panjangkan umurnya di lancarkan rezekinya dan di permudah segala urusanya oleh allah, jadii sekian dari aku kurang lebih nya mohon maaf, wasalamualaikum warohmatullahi wabarokatu.`;
 
 
 // 3. Ganti src dengan nama file fotomu atau URL gambar, dan isi caption-nya
 const PHOTOS = [
   {
     src: "images/wisuda 2026-12-02 at 22.20.29.jpeg",
-    caption: "Momen wisuda kita"
+    caption: "Momen wisuda kita👩‍🎓🧑‍🎓"
   },
   {
     src: "images/bazar sekolah2026-12-02 at 22.11.58.jpeg",
-    caption: "foto bareng di acara sekolah"
+    caption: "foto bareng di acara sekolah🥷"
   },
   {
     src: "images/zoo 2026-12-02 at 22.16.43.jpeg",
-    caption: "Selalu bersamamu"
+    caption: "julun julun jauh pertama kita🫢"
   },
    {
     src: "images/esduren 2026-12-02 at 22.12.17.jpeg",
-    caption: "Selalu bersamamu"
+    caption: "esduren sebelum di tinggal pulkam😭"
   },
    {
     src: "images/exceng 2026-12-02 at 22.13.17.jpeg",
-    caption: "Selalu bersamamu"
+    caption: "ngapain ya kita di sana intinya julun julun😂😉"
   },
   {
     src: "images/foto blokkM 2026-12-02 at 22.21.50.jpeg",
-    caption: "Selalu bersamamu"
+    caption: "jujur iseng tapi seru banget🤗"
   },
   {
     src: "images/joging 2026-12-02 at 22.10.12.jpeg",
-    caption: "Selalu bersamamu"
+    caption: "upss fotoo ini kann, ciee cieee😘"
   },
   {
     src: "images/malam sekolah 2026-12-02 at 22.14.28.jpeg",
-    caption: "Selalu bersamamu"
+    caption: "cieee yangg udahh luluss, semoga langgengg yaaaa💕"
   },
   {
     src: "images/nikahan mba 2026-12-04 at 20.57.23.jpeg",
-    caption: "Selalu bersamamu"
+    caption: "ini sii mbaa yang nikahh kaloo kitaa kapannn? tunggu rezekinyaa dehh😋"
   },
 ];
 

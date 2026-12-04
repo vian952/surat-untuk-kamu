@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Untuk Kamu</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <button class="music-btn" id="musicBtn" type="button" aria-label="Putar atau jeda musik latar" aria-pressed="false">
+    <span class="music-icon" id="musicIcon">♪</span>
+    <span class="music-label" id="musicLabel">Putar Musik</span>
+  </button>
+
+  <audio id="bgMusic" loop preload="auto"></audio>
+
+  <main class="container">
+    <div class="envelope-wrapper" id="envelopeTrigger" role="button" tabindex="0" aria-label="Buka surat">
+      <div class="envelope" id="envelope">
+        <div class="flap"></div>
+        <div class="seal">💘</div>
+      </div>
+      <p class="hintText" id="hintText" data-text="kalau kamu sayang aku 💕, coba kamu klik amplopnya 😋"></p>
+    </div>
+
+    <section class="letter-section" id="letterSection">
+      <h1 class="letter-title">Untuk cantiknyaa akuuu ❤️ tolong di baca baik baik yaa...</h1>
+      <div class="typewriter"><span id="typedText"></span><span class="cursor" id="cursor"></span></div>
+
+      <div class="letter-signature" id="letterSignature">
+     <p class="signature-label">Yang bertanda tangan di wabah ini</p>
+     <img class="signature-img" src="images/TTD 2026-12-04 190611-no-bg.png" alt="Foto Tanda Tangan" />
+     <p class="signature-name">( VIANDHIKA PUTRA VAUZI )</p>
+   </div>
+
+      <div class="gallery-section" id="gallerySection">
+        <h2 class="gallery-heading">Momen Momen Kita</h2>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+  <script src="teks-hp.js"></script>
+</body>
+</html>

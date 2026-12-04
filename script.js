@@ -46,6 +46,10 @@ const PHOTOS = [
     src: "images/malam sekolah 2026-12-02 at 22.14.28.jpeg",
     caption: "Selalu bersamamu"
   },
+  {
+    src: "images/nikahan mba 2026-12-04 at 20.57.23.jpeg",
+    caption: "Selalu bersamamu"
+  },
 ];
 
 const bgMusic = document.getElementById("bgMusic");
